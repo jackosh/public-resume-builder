@@ -6,7 +6,7 @@
     <div
         class="text-h4 text-center"
     >Skills</div>
-    <v-chip-group>
+    <v-chip-group column>
         <v-chip
             v-for="(skill, key) in skills"
             :key="key"
